@@ -1,0 +1,14 @@
+class Main {
+    number : Int <- 10;
+    word : String; -- Declared as a String in the Symbol Table
+
+    main() : Int {
+        {
+            -- TEST 1: Pure Math Mismatch (String + Int)
+            number <- word + 5;
+
+            -- TEST 2: Assignment Mismatch (Assigning an Int to a String variable)
+            word <- 20;
+        }
+    };
+};
